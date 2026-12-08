@@ -1,8 +1,16 @@
 <div align="center">
 
-## RayWrist⚡: Geometry-Guided Wrist-Token Completion<br>for Frozen Vision-Language-Action Models
+## <img src="assets/ray.svg" width="26" height="26" alt=""> RayWrist: Geometry-Guided Wrist-Token Completion<br>for Frozen Vision-Language-Action Models
 
 **Seunghun Baek<sup>\*</sup> · Minjae Lee<sup>\*</sup> · Won Hwa Kim**  
+
+<p align="center">
+  <a href="https://www.postech.ac.kr/eng/">
+    <img src="assets/postech-logo.png" alt="POSTECH" width="160">
+  </a><br>
+  Pohang University of Science and Technology
+</p>
+
 <sup>\* Equal contribution.</sup>
 
 [![Project Page](https://img.shields.io/badge/Project-Page-2563EB.svg)](https://seunghub.github.io/RayWrist-page/)
