@@ -1,14 +1,12 @@
 <div align="center">
 
-## <img src="assets/ray.svg" width="26" height="26" alt=""> RayWrist: Geometry-Guided Wrist-Token Completion<br>for Frozen Vision-Language-Action Models
+## <img src="assets/ray.svg" width="26" height="26" alt="">RayWrist: Geometry-Guided Wrist-Token Completion<br>for Frozen Vision-Language-Action Models
 
 **Seunghun Baek<sup>\*</sup> · Minjae Lee<sup>\*</sup> · Won Hwa Kim**  
 
 <p align="center">
-  <a href="https://www.postech.ac.kr/eng/">
-    <img src="assets/postech-logo.png" alt="POSTECH" width="160">
-  </a><br>
-  Pohang University of Science and Technology
+    Pohang University of Science and Technology 
+  (<img src="assets/postech-logo.png" alt="POSTECH" width="160">)
 </p>
 
 <sup>\* Equal contribution.</sup>
@@ -21,7 +19,7 @@
 [![Task](https://img.shields.io/badge/Task-Robotic%20Manipulation-258A91.svg)](#method)
 [![License](https://img.shields.io/badge/License-Apache%202.0-708090.svg)](#license)
 
-**[🌐 Project Page](https://seunghub.github.io/RayWrist-page/) · [📄 Paper](https://arxiv.org/abs/XXXX.XXXXX) · [🛠️ Installation](#installation) · [📚 Citation](#citation)**
+**[🌐 Project Page](https://seunghub.github.io/RayWrist-page/) · [📄 Paper](https://arxiv.org/abs/XXXX.XXXXX) · [🛠️ Installation](#installation)**
 
 [![RayWrist method overview: all ten stages from missing wrist stream to completed tokens](assets/overview.gif)](overview.mp4)
 
