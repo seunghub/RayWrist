@@ -19,7 +19,7 @@
 [![Task](https://img.shields.io/badge/Task-Robotic%20Manipulation-258A91.svg)](#method)
 [![License](https://img.shields.io/badge/License-Apache%202.0-708090.svg)](#license)
 
-**[🌐 Project Page](https://seunghub.github.io/RayWrist-page/) · [📄 Paper](https://arxiv.org/abs/XXXX.XXXXX) · [🛠️ Installation](#installation)**
+**[🌐 Project Page](https://seunghub.github.io/RayWrist-page/) · [📄 Paper](https://arxiv.org/abs/2612.14342) · [🛠️ Installation](#installation)**
 
 [![RayWrist method overview: all ten stages from missing wrist stream to completed tokens](assets/overview.gif)](overview.mp4)
 
@@ -134,8 +134,8 @@ If this repository is useful for your research, please cite:
   author        = {Baek, Seunghun and Lee, Minjae and Kim, Won Hwa},
   year          = {2026},
   archivePrefix = {arXiv},
-  eprint        = {XXXX.XXXXX},
-  url           = {https://arxiv.org/abs/XXXX.XXXXX}
+  eprint        = {2612.14342},
+  url           = {https://arxiv.org/abs/2612.14342}
 }
 ```
 
